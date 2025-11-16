@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
+             version="3.0">
+  <persistence-unit name="myDb" transaction-type="JTA">
+    <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+    <jta-data-source>java:jboss/datasources/PostgresDS2</jta-data-source> <!-- просто PostgresDS \ PostgresDS2 - local-->
+    <class>main.back.user.model.User</class>
+    <class>main.back.user.model.SessionUser</class>
+    <class>main.back.user.model.ApplicationAdmin</class>
+    <class>main.back.location.model.Location</class>
+    <class>main.back.coordinates.model.Coordinates</class>
+    <class>main.back.person.model.Person</class>
+    <class>main.back.person.model.ImportHistory</class>
+    <properties>
+      <property name="jakarta.persistence.schema-generation.database.action" value="update"/>
+      <property name="hibernate.hbm2ddl.auto" value="update"/>
+      <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+      <property name="hibernate.show_sql" value="true"/>
+      <property name="hibernate.format_sql" value="true"/>
+<!--      <property name="hibernate.default_schema" value="s367617"/> &lt;!&ndash;  public s367617 Для helios&ndash;&gt;-->
+      <property name="hibernate.transaction.jta.platform"
+                value="org.hibernate.service.jta.platform.internal.JBossAppServerJtaPlatform"/>
+      <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/postgres"/> <!-- /studs | postgres  --> <!--  /db - docker | localhost | pg -->
+      <property name="jakarta.persistence.jdbc.user" value="postgres"/> <!-- s367617 |  postgres -->
+      <property name="jakarta.persistence.jdbc.password" value="admin"/> <!-- PUczqX7P9B8Jm0af  | admin -->
+    </properties>
+  </persistence-unit>
+</persistence>

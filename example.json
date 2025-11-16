@@ -1,0 +1,30 @@
+[
+    {
+        "name": "John Doe",
+        "coordinateX": 123.45,
+        "coordinateY": 67.89,
+        "eyeColor": "GREEN",
+        "hairColor": "BROWN",
+        "locationX": 12.34,
+        "locationY": 56,
+        "locationZ": 78.9,
+        "height": 180,
+        "birthday": "1990-05-15T10:30:00",
+        "weight": 75,
+        "nationality": "UNITED_KINGDOM"
+    },
+    {
+        "name": "Jane Smith",
+        "coordinateX": 111.22,
+        "coordinateY": 333.44,
+        "eyeColor": "GREEN",
+        "hairColor": "YELLOW",
+        "locationX": 55.66,
+        "locationY": 77,
+        "locationZ": 88.99,
+        "height": 165,
+        "birthday": "1985-08-20T14:45:00",
+        "weight": 60,
+        "nationality": "VATICAN"
+    }
+]

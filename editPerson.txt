@@ -1,0 +1,35 @@
+"id": 102,
+  "name": "sss",
+  "coordinatesId": 0,
+  "coordinateX": 150,
+  "coordinateY": 500,
+  "locationId": 0,
+  "locationX": 10,
+  "locationY": 20,
+  "locationZ": 30,
+  "eyeColor": "GREEN",
+  "hairColor": "GREEN",
+  "height": 180,
+  "birthday": "1990-05-15T10:30:00",
+  "weight": 75,
+  "nationality": "VATICAN",
+  "owner": "admin"
+
+{
+	"birthday": "2025-11-30T02:25:00",
+	"coordinateX": "111.2244",
+	"coordinateY": 333.44
+	"coordinatesId": 0
+	"eyeColor": null
+	"hairColor": "GREEN"
+	"height": 6
+	"id": 108
+	"locationId": 0
+	"locationX": 55.664
+	"locationY": 774
+	"locationZ": 88
+	"name": "645"
+	"nationality": null
+	"owner": "123123"
+	"weight": 6
+}

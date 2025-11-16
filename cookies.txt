@@ -1,0 +1,2 @@
+# JMeter generated Cookie file
+localhost	TRUE	/	FALSE	0	sessionId	08761ec1-2c56-46b3-ab45-bce34b87aac3
