@@ -7,6 +7,7 @@ import main.back.person.model.Color;
 import main.back.person.model.Country;
 import lombok.Getter;
 import lombok.Setter;
+import main.back.person.validation.UniqueName;
 
 import java.time.LocalDateTime;
 

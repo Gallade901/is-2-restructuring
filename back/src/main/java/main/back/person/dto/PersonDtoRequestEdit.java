@@ -7,6 +7,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 import main.back.person.model.Color;
 import main.back.person.model.Country;
+import main.back.person.validation.UniqueName;
 
 
 import java.time.LocalDateTime;
@@ -20,6 +21,7 @@ public class PersonDtoRequestEdit {
     private long id;
 
     @NotBlank
+    @UniqueName
     private String name;
 
     private Integer coordinatesId;

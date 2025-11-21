@@ -4,7 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a51897bb-e477-42d0-b340-f85cf9cfd88e" name="Changes" comment="" />
+    <list default="true" id="a51897bb-e477-42d0-b340-f85cf9cfd88e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../back/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../back/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../back/src/main/java/main/back/person/controller/PersonController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../back/src/main/java/main/back/person/controller/PersonController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../back/src/main/java/main/back/person/dto/PersonDtoImport.java" beforeDir="false" afterPath="$PROJECT_DIR$/../back/src/main/java/main/back/person/dto/PersonDtoImport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../back/src/main/java/main/back/person/dto/PersonDtoRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../back/src/main/java/main/back/person/dto/PersonDtoRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../back/src/main/java/main/back/person/dto/PersonDtoRequestEdit.java" beforeDir="false" afterPath="$PROJECT_DIR$/../back/src/main/java/main/back/person/dto/PersonDtoRequestEdit.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../back/src/main/resources/META-INF/persistence.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../back/src/main/resources/META-INF/persistence.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../example.json" beforeDir="false" afterPath="$PROJECT_DIR$/../example.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ImportPersons.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ImportPersons.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lab-2-is.jmx" beforeDir="false" afterPath="$PROJECT_DIR$/../lab-2-is.jmx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lab-2.docx" beforeDir="false" afterPath="$PROJECT_DIR$/../lab-2.docx" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,26 +43,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;22&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/MSI/Desktop/reports/ИС-Реструкт/lab-2/front&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/MSI/AppData/Roaming/JetBrains/IntelliJIdea2024.2/node/versions/20.15.0/node&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.43563217&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Node.js.ImportPersons.js.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "jdk.selected.JAVA_MODULE": "22",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/MSI/Desktop/reports/ИС-Реструкт/lab-2/front",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "C:/Users/MSI/AppData/Roaming/JetBrains/IntelliJIdea2024.2/node/versions/20.15.0/node",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.43563217",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -62,7 +75,10 @@
       <workItem from="1762442926274" duration="1327000" />
       <workItem from="1762444262212" duration="566000" />
       <workItem from="1762444846047" duration="12662000" />
-      <workItem from="1763312134293" duration="633000" />
+      <workItem from="1763312134293" duration="2382000" />
+      <workItem from="1763330873553" duration="2145000" />
+      <workItem from="1763474995481" duration="596000" />
+      <workItem from="1763651298294" duration="2143000" />
     </task>
     <servers />
   </component>

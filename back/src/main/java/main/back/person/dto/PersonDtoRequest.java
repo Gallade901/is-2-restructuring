@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.Setter;
 import main.back.person.model.Color;
 import main.back.person.model.Country;
+import main.back.person.validation.UniqueName;
 
 
 import java.time.LocalDateTime;
@@ -13,6 +14,7 @@ import java.time.LocalDateTime;
 @Setter
 public class PersonDtoRequest {
     @NotBlank
+    @UniqueName
     private String name;
 
     private Integer coordinatesId = 0;

@@ -97,7 +97,7 @@ const ImportPersons = () => {
                 }, 2000);
             } else {
                 const errorText = await response.text();
-                setImportResult(`❌ Ошибка: неверный формат данных`);
+                setImportResult(`❌ Ошибка: ${errorText}`);
             }
         } catch (error) {
             setImportResult(`❌ Ошибка: ${error.message}`);

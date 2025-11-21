@@ -11,6 +11,8 @@
           </elementProp>
         </collectionProp>
       </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
     </TestPlan>
     <hashTree>
       <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults">
@@ -35,7 +37,7 @@
         </elementProp>
       </ThreadGroup>
       <hashTree>
-        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Edit Person">
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Edit Person" enabled="false">
           <stringProp name="HTTPSampler.path">${BASE_PATH}/person</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">PUT</stringProp>
@@ -58,7 +60,7 @@
 	&quot;locationX&quot;: 55.664,&#xd;
 	&quot;locationY&quot;: 774,&#xd;
 	&quot;locationZ&quot;: 88,&#xd;
-	&quot;name&quot;: &quot;64&quot;,&#xd;
+	&quot;name&quot;: &quot;644&quot;,&#xd;
 	&quot;nationality&quot;: null,&#xd;
 	&quot;owner&quot;: &quot;123123&quot;,&#xd;
 	&quot;weight&quot;: 6&#xd;
@@ -69,7 +71,7 @@
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="" elementType="Header">
                 <stringProp name="Header.name">Content-Type</stringProp>
@@ -153,9 +155,9 @@
           <stringProp name="filename"></stringProp>
         </ResultCollector>
         <hashTree/>
-        <SyncTimer guiclass="TestBeanGUI" testclass="SyncTimer" testname="Synchronizing Timer">
-          <intProp name="groupSize">5</intProp>
-          <longProp name="timeoutInMs">5000</longProp>
+        <SyncTimer guiclass="TestBeanGUI" testclass="SyncTimer" testname="Synchronizing Timer" enabled="true">
+          <intProp name="groupSize">100</intProp>
+          <longProp name="timeoutInMs">1000</longProp>
         </SyncTimer>
         <hashTree/>
         <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Get Pesron" enabled="false">
@@ -169,8 +171,8 @@
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree/>
-        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="delete Person">
-          <stringProp name="HTTPSampler.path">${BASE_PATH}/person/102</stringProp>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="delete Person" enabled="false">
+          <stringProp name="HTTPSampler.path">${BASE_PATH}/person/151</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">DELETE</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -181,7 +183,7 @@
           <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
         </HTTPSamplerProxy>
         <hashTree/>
-        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Create Person" enabled="false">
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Create Person">
           <stringProp name="HTTPSampler.path">${BASE_PATH}/person</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
@@ -203,7 +205,7 @@
 	&quot;locationX&quot;: 55.664,&#xd;
 	&quot;locationY&quot;: 774,&#xd;
 	&quot;locationZ&quot;: 88,&#xd;
-	&quot;name&quot;: &quot;64&quot;,&#xd;
+	&quot;name&quot;: &quot;64m&quot;,&#xd;
 	&quot;nationality&quot;: null,&#xd;
 	&quot;login&quot;: &quot;123123&quot;,&#xd;
 	&quot;weight&quot;: 6&#xd;
@@ -214,7 +216,7 @@
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="" elementType="Header">
                 <stringProp name="Header.name">Content-Type</stringProp>
@@ -259,7 +261,7 @@
 		&quot;locationX&quot;: 55.664,&#xd;
 		&quot;locationY&quot;: 774,&#xd;
 		&quot;locationZ&quot;: 88,&#xd;
-		&quot;name&quot;: &quot;64&quot;,&#xd;
+		&quot;name&quot;: &quot;64j&quot;,&#xd;
 		&quot;nationality&quot;: null,&#xd;
 		&quot;weight&quot;: 7&#xd;
 	}&#xd;
@@ -270,7 +272,51 @@
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+            <collectionProp name="HeaderManager.headers">
+              <elementProp name="" elementType="Header">
+                <stringProp name="Header.name">Content-Type</stringProp>
+                <stringProp name="Header.value">application/json</stringProp>
+              </elementProp>
+            </collectionProp>
+          </HeaderManager>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Edit Person 2" enabled="false">
+          <stringProp name="HTTPSampler.path">${BASE_PATH}/person</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">PUT</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+	&quot;birthday&quot;: &quot;2025-11-30T02:25:00&quot;,&#xd;
+	&quot;coordinateX&quot;: &quot;111.2244&quot;,&#xd;
+	&quot;coordinateY&quot;: 333.44,&#xd;
+	&quot;coordinatesId&quot;: 0,&#xd;
+	&quot;eyeColor&quot;: null,&#xd;
+	&quot;hairColor&quot;: &quot;GREEN&quot;,&#xd;
+	&quot;height&quot;: 6,&#xd;
+	&quot;id&quot;: 110,&#xd;
+	&quot;locationId&quot;: 0,&#xd;
+	&quot;locationX&quot;: 55.664,&#xd;
+	&quot;locationY&quot;: 774,&#xd;
+	&quot;locationZ&quot;: 88,&#xd;
+	&quot;name&quot;: &quot;644&quot;,&#xd;
+	&quot;nationality&quot;: null,&#xd;
+	&quot;owner&quot;: &quot;123123&quot;,&#xd;
+	&quot;weight&quot;: 6&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="" elementType="Header">
                 <stringProp name="Header.name">Content-Type</stringProp>

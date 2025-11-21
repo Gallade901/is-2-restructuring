@@ -19,6 +19,7 @@ import main.back.person.dto.*;
 import main.back.person.model.ImportHistory;
 import main.back.person.model.Person;
 import main.back.user.model.User;
+import org.w3c.dom.ls.LSOutput;
 
 import javax.naming.InitialContext;
 import java.time.LocalDateTime;
@@ -47,7 +48,7 @@ public class PersonController {
     @Produces(MediaType.APPLICATION_JSON)
     public Response importPersons(@Valid List<PersonDtoImport> personImportDtos,
                                   @QueryParam("login") String login) {
-        EntityTransaction transaction = em.getTransaction();
+//        EntityTransaction transaction = em.getTransaction();
         ImportHistory importHistory = null;
         try {
             transaction.begin();
@@ -57,13 +58,36 @@ public class PersonController {
                     .setParameter("login", login)
                     .getSingleResult();
 
-            importHistory = new ImportHistory(user, "IN_PROGRESS", 0, LocalDateTime.now());
+            importHistory = new ImportHistory(user, "ERROR", 0, LocalDateTime.now());
             em.persist(importHistory);
             em.flush();
+            transaction.commit();
+        } catch (Exception e) {
+            transaction.rollback();
+            e.printStackTrace();
+        }
+        try {
+            transaction.begin();
+            // Получаем пользователя
+            User user = em.createQuery("SELECT u FROM User u WHERE u.login = :login", User.class)
+                    .setParameter("login", login)
+                    .getSingleResult();
 
             List<Person> importedPersons = new ArrayList<>();
 
             for (PersonDtoImport dto : personImportDtos) {
+                String name = dto.getName().trim();
+                TypedQuery<Long> query = em.createQuery(
+                        "SELECT COUNT(p) FROM Person p WHERE p.name = :name", Long.class);
+                query.setLockMode(LockModeType.PESSIMISTIC_WRITE);
+                query.setParameter("name", name.trim());
+                Long existingCount = query.getSingleResult();
+                if (existingCount > 0) {
+                    transaction.rollback();
+                    return Response.status(Response.Status.BAD_REQUEST)
+                            .entity("Персонаж с именем '" + name + "' уже существует")
+                            .build();
+                }
                 // Создание Coordinates
                 Coordinates coordinates = new Coordinates(
                         dto.getCoordinateX(),
@@ -200,6 +224,19 @@ public class PersonController {
             User user = em.createQuery("SELECT u FROM User u WHERE u.login = :login", User.class)
                     .setParameter("login", login)
                     .getSingleResult();
+
+            String name = personDtoRequest.getName().trim();
+            TypedQuery<Long> query = em.createQuery(
+                    "SELECT COUNT(p) FROM Person p WHERE p.name = :name", Long.class);
+            query.setLockMode(LockModeType.PESSIMISTIC_WRITE);
+            query.setParameter("name", name.trim());
+            Long existingCount = query.getSingleResult();
+            if (existingCount > 0) {
+                transaction.rollback();
+                return Response.status(Response.Status.BAD_REQUEST)
+                        .entity("Персонаж с именем '" + name + "' уже существует")
+                        .build();
+            }
 
             Coordinates coordinates;
             Location location;
